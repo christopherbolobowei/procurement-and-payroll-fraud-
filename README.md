@@ -1,13 +1,91 @@
-Procurement-and-Payroll-Fraud-Analysis/
-│
-├── README.md
-│
-├── images/
-│   ├── payroll-dashboard.png
-│   └── procurement-dashboard.png
-│
-├── Excel/
-│   └── Analysis.xlsx
-│
-└── PowerBI/
-    └── Fraud-Analysis.pbix
+#PROCUREMENT AND PAYROLL FRAUD ANALYSIS
+
+Project Overview
+
+This project focuses on analysing procurement and payroll data to identify potential fraud risks, financial discrepancies, irregular transactions, and weaknesses in internal controls. The aim is to provide data-driven insights that support transparency, accountability, and better financial management.
+
+Project Objectives
+
+- Identify potential procurement and payroll fraud indicators.
+- Analyse discrepancies between recorded salaries and actual salaries received.
+- Identify departments with the highest suspected payroll irregularities.
+- Examine relationships between salary differences and fraud flags.
+- Provide recommendations to strengthen financial controls.
+
+Business Questions
+
+1. Which department has the highest number of suspected payroll fraud cases?
+2. Which department records the highest salary discrepancies?
+3. What is the total difference between salaries recorded in the system and salaries received?
+4. Is there a relationship between salary differences and fraud flags?
+5. Which departments require further investigation?
+6. What procurement activities show potential irregularities?
+
+Tools and Technologies
+
+- Microsoft Excel: Data cleaning, data preparation, calculations, and analysis.
+- Power BI: Data visualization, interactive dashboards, and reporting.
+- Statistical Analysis: Correlation analysis, regression analysis, and ANOVA.
+
+Analytical Methods
+
+- Data cleaning and transformation.
+- Descriptive statistical analysis.
+- Pearson correlation analysis.
+- Regression analysis.
+- ANOVA and statistical significance testing.
+- Departmental comparison.
+- Fraud indicator analysis.
+- Actual versus predicted salary analysis.
+
+Key Payroll Findings
+
+The payroll analysis covered 148 employees across five departments.
+
+Key Indicator| Result
+Total salary recorded| $1,196.45M
+Total salary received| $1,089.44M
+Total salary difference| $107.02M
+Total fraud flags| 84
+
+Departmental Findings
+
+- Operations: Highest salary difference of $27.13M and highest number of fraud flags (21).
+- Finance: Recorded 18 fraud flags and a salary difference of $21.73M.
+- HR: Recorded 16 fraud flags and a salary difference of $21.17M.
+- Marketing: Recorded 15 fraud flags and a salary difference of $20.32M.
+- IT: Recorded 14 fraud flags and a salary difference of $16.65M.
+
+Correlation Analysis
+
+The department-level analysis showed a strong positive relationship between salary differences and fraud flags, with a correlation coefficient of approximately 0.95.
+
+This suggests that departments with higher salary discrepancies also tend to have more fraud flags. However, this relationship is indicative and does not establish that fraud has occurred.
+
+Recommendations
+
+1. Conduct detailed payroll audits and investigate salary discrepancies.
+2. Prioritize the Operations Department for further investigation.
+3. Strengthen payroll verification and approval procedures.
+4. Introduce regular reconciliation between payroll records and bank payments.
+5. Improve procurement monitoring and supplier verification.
+6. Establish stronger internal controls to reduce financial irregularities.
+
+Project Deliverables
+
+- Data cleaning and preparation.
+- Excel analysis and statistical calculations.
+- Power BI interactive dashboard.
+- Procurement and payroll fraud findings.
+- Correlation and regression analysis.
+- Executive summary and recommendations.
+
+Conclusion
+
+This project demonstrates how data analytics can help organizations identify potential financial irregularities, assess fraud risks, and improve internal controls. The findings provide useful insights for further investigation and informed management decisions.
+
+Author
+
+Christopher Bolobowei
+
+Aspiring Data Analyst | Excel | Power BI | Statistical Analysis | Data Visualization
