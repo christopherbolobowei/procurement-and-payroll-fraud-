@@ -2,7 +2,7 @@
 
 Project Overview
 
-This project focuses on analysing procurement and payroll data to identify potential fraud risks, financial discrepancies, irregular transactions, and weaknesses in internal controls. The aim is to provide data-driven insights that support transparency, accountability, and better financial management.
+This project analyses procurement and payroll data to identify potential fraud risks, financial discrepancies, irregular transactions, and internal control weaknesses. The aim is to provide data-driven insights that support transparency, accountability, and better financial management.
 
 Project Objectives
 
