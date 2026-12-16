@@ -1,6 +1,3 @@
-<img width="780" height="496" alt="Screenshot 2026-12-12 142350" src="https://github.com/user-attachments/assets/92c6023d-9ffd-404e-888a-e826fc011c29" />
-
-
 #PROCUREMENT AND PAYROLL FRAUD ANALYSIS
 
 Project Overview
