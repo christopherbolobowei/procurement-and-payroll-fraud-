@@ -2,7 +2,8 @@
 
 Project Overview
 
-This project analyses procurement and payroll data to identify potential fraud risks, financial discrepancies, irregular transactions, and internal control weaknesses. The aim is to provide data-driven insights that support transparency, accountability, and better financial management.
+This project analyses procurement and payroll data to identify potential fraud risks, financial discrepancies, irregular transactions, and internal control weaknesses. The aim is to provide data-driven insights that support transparency, accountability, and better financial management. This project includes an interactive Power BI dashboarddevelopedto analiseprocurement and payroll fraud risks.
+The dashboard presents: (i) payroll salary discrepancies. (ii) suspected payroll fraud indicators; (iii) Department fraud analysis. (iv) Correlation between salary differences and fraud flags; (v) Key findings and recommendations.
 
 Project Objectives
 
