@@ -1,3 +1,5 @@
+<img width="780" height="496" alt="Screenshot 2026-12-12 142350" src="https://github.com/user-attachments/assets/4e3fed29-6f36-4452-a3b5-cfc57f59f30c" />
+<img width="780" height="496" alt="Screenshot 2026-12-12 142350" src="https://github.com/user-attachments/assets/75fb4a75-3932-411f-b9d3-9114c5e88f52" />
 #PROCUREMENT AND PAYROLL FRAUD ANALYSIS
 
 Project Overview
@@ -9,7 +11,14 @@ Project Objectives
 
 - Identify potential procurement and payroll fraud indicators.
 - Analyse discrepancies between recorded salaries and actual salaries received.
-- Identify departments with the highest suspected payroll irregularities.
+- Identify departm<img width="780" height="496" alt="Screenshot 2026-12-12 142350" src="https://github.com/user-attachments/assets/908598d9-b2b1-4b4f-b941-366b6cfba8f0" />
+<img width="780" height="496" alt="Screenshot 2026-12-12 142350" src="https://github.com/user-attachments/assets/2e2fd442-a661-4871-b40a-e5fe833cd27f" />
+<img width="780" height="496" alt="Screenshot 2026-12-12 142350" src="https://github.com/user-attachments/assets/0a53c5ed-62c2-4817-83fd-7c4c20173f46" />
+<img width="780" height="496" alt="Screenshot 2026-12-12 142350" src="https://github.com/user-attachments/assets/6dc673b3-cbb8-4ab5-8ee0-dc043a94f304" />
+<img width="780" height="496" alt="Screenshot 2026-12-12 142350" src="https://github.com/user-attachments/assets/7481ac7a-860d-4a37-b41d-731ce1e6caec" />
+<img width="780" height="496" alt="Screenshot 2026-12-12 142350" src="https://github.com/user-attachments/assets/cc08f34f-fa8e-45f4-962c-e89bb990cb4d" />
+<img width="780" height="496" alt="Screenshot 2026-12-12 142350" src="https://github.com/user-attachments/assets/ec20d06c-fa59-4926-ac91-72112bc9892a" />
+ents with the highest suspected payroll irregularities.
 - Examine relationships between salary differences and fraud flags.
 - Provide recommendations to strengthen financial controls.
 
@@ -83,7 +92,7 @@ Project Deliverables
 
 Conclusion
 
-This project demonstrates how data analytics can help organizations identify potential financial irregularities, assess fraud risks, and improve internal controls. The findings provide useful insights for further investigation and informed management decisions.
+This project demonstrates how data analytics can help organizations identify potential financial irregularities, assess fraud risks, and improve internal controls. The fin<img width="780" height="496" alt="Screenshot 2026-12-12 142350" src="https://github.com/user-attachments/assets/bb548790-179b-4777-a0bc-179d7c925446" />ings provide useful insights for further investigation and informed management decisions.
 
 Author
 
