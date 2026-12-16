@@ -85,7 +85,7 @@ Project Deliverables
 
 Conclusion
 
-This project demonstrates how data analytics can help organizations identify potential financial irregularities, assess fraud risks, and improve internal controls. The fin<img width="780" height="496" alt="Screenshot 2026-12-12 142350" src="https://github.com/user-attachments/assets/bb548790-179b-4777-a0bc-179d7c925446" />ings provide useful insights for further investigation and informed management decisions.
+This project demonstrates how data analytics can help organizations identify potential financial irregularities, assess fraud risks, and improve internal controls. The findings provide useful insights for further investigation and informed management decisions.
 
 Author
 
